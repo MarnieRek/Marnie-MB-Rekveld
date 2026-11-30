@@ -1,3 +1,33 @@
+30 november (maandag); sprint 2
+Practicum formulieren:
+Ik heb een account aangemaakt bij web3forms om de 'lelijke' formulier template code te kopiëren en heb vervolgens een html pagina aangemaakt om daar het formulier gemakkelijk in te stylen.
+En de stappen gevolgt op het DLO.
+
+Check-out:
+1. Wat zijn HTML landmark role elements?
+
+2. Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+
+3. Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+
+---
+27 november (vrijdag); voortgang
+Ik had mijn feedbacksgesprek met Diederik en Ishan(?), een studentassistent. Veel van de feedback verwachte ik al want ik miste een aantal functies en inhoudelijke informatie.
+
+Als idee had Diederik dat de pagina bovenaan begint met geen tot weinig groen verwerkt in de gothische architectuur en zodra je naar beneden scrollt er steeds meer groen te zien is. Dit vind ik een heel leuk idee, maar ik ben bang dat het te lastig wordt om te coderen.
+
+Verbeterpunten: Maak de architectuur en groen samen één geheel. Font is onleesbaar om te drukke achtergrond (maak eventueel de achtergrond egaal). 
+Code mag wat opgeruimt worden (haal onnodige code weg), nest code bij elkaar (doe alle media query onder de code van de mobile schermen niet alles onderaan)
+
+To-do lijstje; 
+-Dark/light versie
+-Meer inhoud
+-Werkende navigatie linkss
+-Achtergrond hamburgermenu designen
+-Lily icon transparantie weghalen (niet te zien op mac)
+-De spaties vervangen met - bij afbeelding en anderen bronnen.
+
+---
 26 november (donderdag); thuiswerk
 
 Ik kwam thuis en ik kwam erachter dat mijn footer verdwenen was dus dat moest ik eerst oplossen.

@@ -295,8 +295,88 @@ body {
     margin: 10px 0;
   }
 
+/**************************
+* MARK: Formulier
+**************************/
 
+html {
+    --bg-invalid: lightpink;
+    --bg-valid: lightgreen;
+    --highlight-valid: green;
+    --highlight-invalid: deeppink;
+}
 
+form { 
+  max-width: 30em;
+  display: grid;
+
+}
+
+label:has(input[type="checkbox"]) {
+ display: flex;
+ align-items: baseline;
+}
+
+textarea {
+ field-sizing: content;
+ min-height: 10lh;
+ padding:  1em;
+ caret-color: var(--highlight-invalid);
+}
+
+input, textarea {
+ font: inherit;
+ border: 1px solid var(--highlight-invalid);
+}
+
+input:focus,
+textarea:focus,
+button:focus{
+    outline: .2em solid var(--highlight-invalid);
+    outline-offset: .2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover{
+    outline: .2em solid white;
+    outline-offset: .2em;
+}
+
+input:valid,
+textarea:valid{
+    border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus{
+    outline: .2em solid var(--highlight-valid);
+}
+
+fieldset {
+ border: none;
+ padding: 1em;
+ background: var(--bg-invalid);
+ margin-block-end: 1em;
+ border: 1px solid var(--highlight-invalid);
+}
+
+fieldset:valid {
+    background: var(--bg-valid);
+}
+
+legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: .5em 1em 0;
+    font-weight: bold;
+}
+
+label {
+  gap: .25em;
+  margin-block-end: 1em;
+}
 /**************************
 * MARK: Footer
 **************************/
