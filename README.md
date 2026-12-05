@@ -1,3 +1,19 @@
+2 december (woensdag); 
+
+Practica grid-areas:
+
+Oefening 1: https://codepen.io/editor/Marnie-Rekveld/pen/01a236e3-4278-764c-98eb-c6494631990b
+
+Oefening 2: https://codepen.io/editor/Marnie-Rekveld/pen/01a23709-acec-727c-960b-003e3f056740
+
+Oefening 3: https://codepen.io/editor/Marnie-Rekveld/pen/01a23722-479e-71cc-9fdb-2da059ef87a7
+
+1 december (dinsdag);
+
+Practicum Everything images:
+<img src="./readme-images/Screenshot 2026-12-02 134357.png" alt="oefening 1 everything images">
+<img src="./readme-images/Screenshot 2026-12-02 141155.png" alt="oefening 2 everything images">
+
 30 november (maandag); sprint 2
 Practicum formulieren:
 Ik heb een account aangemaakt bij web3forms om de 'lelijke' formulier template code te kopiëren en heb vervolgens een html pagina aangemaakt om daar het formulier gemakkelijk in te stylen.
@@ -26,6 +42,12 @@ To-do lijstje;
 -Achtergrond hamburgermenu designen
 -Lily icon transparantie weghalen (niet te zien op mac)
 -De spaties vervangen met - bij afbeelding en anderen bronnen.
+-Met custom-properties werken
+-Bekijk architectuur websites 'hoe doen zij het?'
+
+Websites ter inspiratie:
+-https://wahooart.com/fr/articles/bpa-misc-dissolution-architecturale-le-langage-visuel-de-la-decomposition-et-de-la-ruine-dans-l-histoire-de-l-art-fr/
+-https://www.awwwards.com/websites/architecture/
 
 ---
 26 november (donderdag); thuiswerk
@@ -104,7 +126,7 @@ Oefening 2: https://codepen.io/editor/Marnie-Rekveld/pen/01a20ff5-fcf9-72fa-805a
 
 Oefening 3: https://codepen.io/editor/Marnie-Rekveld/pen/01a211d0-f53b-728c-8fe4-0df44ee18f7c
 
-Oefening 4: ~~~
+Oefening 4: https://codepen.io/editor/Marnie-Rekveld/pen/01a23391-060c-73da-94f3-526ddeb51a88
 
 ---
 19 november (donderdag); thuiswerk
@@ -135,15 +157,6 @@ Presenteren voor klasgenoten en de volgende vragen beantwoorden.
 Na het mirobord te vullen voor de visuel research ben ik toch een andere directie opgegaan. Namelijk Enchanted ruins/romantic decay het is zijn dan vooral oude gebouwen die leeg staan en natuur het heeft overgenomen.
 
 <img src="./readme-images/Visual Research klas 201.svg" alt=" Visual Research Miro">
-
-Bespreek in duo's
-
-1. Wat zijn de beste ideeën en waarom? ... en waarom de andere minder?
-2. Zijn uitgangspunten terug te zien in de schetsen? Hoe is dat zichtbaar?
-3. Is het idee online te vertalen? Hoe zouden vorm/ kleur of typografie in een schermontwerp kunnen worden getoond?
-4. Is het idee expressief? Zit er genoeg uitdaging is? Ga je hiermee nieuwe CSS technieken leren? Zie je animaties of transities voor je?
-5. Is het idee leuk en verrassend? Heb je zin om 'dit ontwerp' te maken?
-
 
 Check-out:
 1. Leg uit waar het Visual Research in 3 stappen naartoe werkt.
@@ -176,7 +189,9 @@ Oefening 1:
 
 Oefening 2: https://codepen.io/editor/Marnie-Rekveld/pen/01a1ea59-2992-71d9-9b28-d683bfd7241b.
 
-Oefening 3: ~~~
+Oefening 3: Ik heb de code (volgensmij) goed gedaan maar ik kreeg alsnog niet de donkere img zodra ik op dark mode was.
+
+<img src="./readme-images/Screenshot 2026-12-02 130024.png" alt="Oefening 3 dark en light html">
 
 En om morgen te kunnen presenteren heb ik een aantal foto's bij elkaar gezocht en in de presentatietemplate gedaan.
 

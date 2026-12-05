@@ -10,50 +10,8 @@
 }
 
 @font-face {
-  font-family: "compagnon";
-  src: url(../fonts/compagnon/Compagnon-Roman.otf);
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "fallin";
-  src: url(../fonts/fallin-for-you-script/Fallin\ For\ You\ Script.otf);
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "fathan";
-  src: url(../fonts/fathan/Fathan-DisplaySerif.otf);
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "flowmery";
-  src: url(../fonts/flowmery/Flowmery-Regular.ttf);
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
   font-family: "hackensack";
   src: url(../fonts/hackensack/Hackensack-SemiBold.otf);
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "jastyka";
-  src: url(../fonts/jastyka/Jastyka.ttf);
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "kingjola";
-  src: url(../fonts/kingjola/kingjola.ttf);
   font-weight: 400;
   font-style: normal;
 }
@@ -65,20 +23,19 @@
   font-style: normal;
 }
 
-@font-face {
-  font-family: "pauline";
-  src: url(../fonts/pauline_script/pauline\ script.otf);
-  font-weight: 400;
-  font-style: normal;
-}
-
-
 /**************************
 * MARK: Custom properties
 **************************/
 
 html {
   color-scheme: light dark;
+  
+  scroll-padding-top: 5em;
+
+  @media (prefers-reduced-motion: no-preference) {
+    scroll-behavior: smooth;
+  }
+  
 }
 
 /**************************
@@ -88,7 +45,6 @@ html {
 * {
   margin: 0;
   padding: 0;
-  /* line-height: 1.5; */
 }
 
 *,
@@ -105,15 +61,13 @@ h1 {
   font-family: "league", system-ui;
   font-size: clamp(2em, 8vw, 4em);
   color: darkgreen;
-  /* text-shadow: 8px 8px 15px darkgreen; */
-  
+ 
 }
 
 h2 {
   font-family: "colitez";
   letter-spacing: .1em;
   color: rgb(143, 80, 29);
-  /* margin: 20px 0px 20px 0px; */
 }
 
 p {
@@ -128,6 +82,7 @@ a {
   font-family: "hackensack";
   letter-spacing: .1em; 
 }
+
 /**************************
 * MARK: Header
 **************************/
@@ -172,12 +127,6 @@ header p {
 * MARK: Hamburgermenu
 **************************/
 
-/* header img{
-  grid-column: 4;
-  grid-row: 1/4;
-  justify-self: end;
-} */
-
 .menu-button{
  cursor: pointer;
  grid-column-start: 3;
@@ -192,30 +141,11 @@ header p {
   display: block;
   grid-column-start: 3;
 }
-/* .hide {
- display: none;
-   } */
-
 
  &.is-open{ 
   background-image: url(../images/icon\ lily\ open\ small.webp);
  }
 
-
-/* .menu-closed img {
-  width: 50px;
-  height: auto;
-  display: block;
-  grid-column-start: 3;
-}
-
-.menu-open {
-  display: none;
-  width: auto;
-  height: auto;
-  display:
-  
-} */
 
 .menu-nav {
   position: fixed;
@@ -225,8 +155,6 @@ header p {
   max-width:24em;
   aspect-ratio: 1/1;
   background-color: ivory;
-
-  /* translate: 0 calc(-110% - 8.625em); */
 
   translate:100% 0;
   z-index: 20;
@@ -260,9 +188,9 @@ header ul {
 * MARK: Body & Main
 **************************/
 body {
-  background-image: url(../images/background\ digital\ garden\ sprint\ 1.webp);
+  background-image: url(../images/Gothic-window-bg.svg);
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
 
 
   main {
@@ -300,10 +228,10 @@ body {
 **************************/
 
 html {
-    --bg-invalid: lightpink;
+    --bg-invalid: rgb(143, 80, 29);
     --bg-valid: lightgreen;
     --highlight-valid: green;
-    --highlight-invalid: deeppink;
+    --highlight-invalid: white;
 }
 
 form { 
@@ -318,7 +246,7 @@ label:has(input[type="checkbox"]) {
 }
 
 textarea {
- field-sizing: content;
+ field-sizing: fixed;
  min-height: 10lh;
  padding:  1em;
  caret-color: var(--highlight-invalid);
@@ -368,7 +296,7 @@ fieldset:valid {
 legend {
     background: inherit;
     width: 100%;
-    margin: 0 -1em;
+    margin: 2em -1em;
     padding: .5em 1em 0;
     font-weight: bold;
 }
@@ -382,7 +310,6 @@ label {
 **************************/
 
 footer {
-  /* position: relative; */
   background-color: beige;
   opacity: 80%;
   display: grid;
