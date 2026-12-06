@@ -38,6 +38,16 @@ html {
   
 }
 
+:root {
+  --background: ivory;
+  --color-text: ivory;
+  --titel: darkgreen;
+  --kopjes: darkgreen;
+  --kopjes-alt: grey;
+  --link: rgb(119, 188, 121);
+  --link-alt: rgb(143, 80, 29); 
+}
+
 /**************************
 * MARK: Algemene Styling
 **************************/
@@ -60,25 +70,24 @@ img {
 h1 {
   font-family: "league", system-ui;
   font-size: clamp(2em, 8vw, 4em);
-  color: darkgreen;
- 
+  color: var(--titel);
 }
 
 h2 {
   font-family: "colitez";
   letter-spacing: .1em;
-  color: rgb(143, 80, 29);
+  color: var(--kopjes);
 }
 
 p {
   font-family: "hackensack";
   letter-spacing: .1em;
-  color: rgb(117 113 97);
+  color: var(--color-text);
   font-size: 1.5em;
 }
 
 a {
-  color: rgb(119, 188, 121);
+  color: var(--link);
   font-family: "hackensack";
   letter-spacing: .1em; 
 }
@@ -92,35 +101,29 @@ header {
   grid-template-columns: 1fr auto;
   grid-template-rows: auto auto;
   align-items: start;
-  background-color: beige;
-  opacity: 80%;
+  background-color: var(--background);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);  
   padding: 1em;
   position: sticky;
   top: 0;
   z-index: 10;
 }
 
-
-
 header h1 {
   grid-column: 1 / 2;
-  /* grid-row: 1/ -3; */
-  /* grid-column: 1; */
   margin: 20px 0px -10px 40px;
   margin-left: 0;
   font-size: clamp(2.2em, 8vw, 4em);
-  
 }
 
 header p {
   grid-column: 1;
   grid-row: 2;
   align-items: center;
-  color: rgb(117 113 97);
+  color: var(--kopjes-alt);
   font-size: clamp(.5em, 4vw, 1.5em);
   margin: 0px 0px 0px 40px;
   margin-left: 0;
-
 }
 
 /**************************
@@ -154,17 +157,18 @@ header p {
   width:100%;
   max-width:24em;
   aspect-ratio: 1/1;
-  background-color: ivory;
+  background-color: var(--background);
+  box-shadow: 
+    inset 0 8px 8px -8px rgba(0, 0, 0, 0.7),
+    0 5px 8px -3px rgba(0, 0, 0, 0.4);
 
   translate:100% 0;
   z-index: 20;
   transition: translate .5s;
-
 }
 
 .menu-nav.is-open{ 
     translate: 0 0;
-    
   }
 
   .menu-nav ul {
@@ -190,8 +194,8 @@ header ul {
 body {
   background-image: url(../images/Gothic-window-bg.svg);
   background-repeat: no-repeat;
-  background-size: contain;
-
+  background-size: cover;
+  background-position: center 8.65em;
 
   main {
     display: grid;
@@ -199,13 +203,10 @@ body {
     row-gap: 2em;
 
     max-width: 50em;
-    min-height: 400vh;
+    min-height: 313vh;
     margin: auto;
     margin-top: 80px;
-  
   }
-
-  
   }
 
   article {
@@ -237,7 +238,8 @@ html {
 form { 
   max-width: 30em;
   display: grid;
-
+  border-radius: 5px;
+  padding: 20px;
 }
 
 label:has(input[type="checkbox"]) {
@@ -305,13 +307,14 @@ label {
   gap: .25em;
   margin-block-end: 1em;
 }
+
 /**************************
 * MARK: Footer
 **************************/
 
 footer {
-  background-color: beige;
-  opacity: 80%;
+  background-color: var(--background);
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.3);  
   display: grid;
   grid-template-columns: 1fr;
   gap: 1em;
@@ -331,7 +334,6 @@ footer ul{
   font-size: 1.2em;
 }
 
-
 .back-to-top {
   cursor: pointer;
   grid-column: 1;
@@ -340,7 +342,6 @@ footer ul{
   border: none;
   width: 50px;
   margin: 0 1em 1em 0;
-
 }
 
 .back-to-top img {
@@ -366,12 +367,13 @@ footer ul{
   display: block;
   margin: 0;
   padding: 0;
-  color: rgb(143, 80, 29); 
   list-style: none;
   text-align: center;
 }
 
-
+.webring a {
+  color: var(--link-alt); 
+}
 
 /**************************
 * MARK: Groter scherm
@@ -405,7 +407,6 @@ footer ul{
   footer nav {
     grid-column: 1;
     grid-row: 1/3;
-
   }
 
   .back-to-top {
