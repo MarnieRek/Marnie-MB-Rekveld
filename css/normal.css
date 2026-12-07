@@ -29,23 +29,29 @@
 
 html {
   color-scheme: light dark;
+    --background: ivory;
+    --color-text: ivory;
+    --titel: darkgreen;
+    --kopjes: darkgreen;
+    --kopjes-alt: grey;
+    --link: rgb(119, 188, 121);
+    --link-alt: rgb(143, 80, 29); 
+
+  @media (prefers-color-scheme: light) {
+    color-scheme: dark;
+    --background: darkgreen;
+    --color-text: grey;
+    --titel: tan;
+    --kopjes-alt: ivory;
+    --link: lightyellow;
+    --link-alt: tan;
+  }
   
   scroll-padding-top: 5em;
 
   @media (prefers-reduced-motion: no-preference) {
     scroll-behavior: smooth;
   }
-  
-}
-
-:root {
-  --background: ivory;
-  --color-text: ivory;
-  --titel: darkgreen;
-  --kopjes: darkgreen;
-  --kopjes-alt: grey;
-  --link: rgb(119, 188, 121);
-  --link-alt: rgb(143, 80, 29); 
 }
 
 /**************************
@@ -151,6 +157,8 @@ header p {
 
 
 .menu-nav {
+  display: flex;
+  flex-direction: column;
   position: fixed;
   right: 0;
 
@@ -165,6 +173,11 @@ header p {
   translate:100% 0;
   z-index: 20;
   transition: translate .5s;
+}
+
+.menu-button:focus-visible {
+    outline: 3px solid darkgreen;
+    outline-offset: 5px;
 }
 
 .menu-nav.is-open{ 
@@ -186,6 +199,13 @@ header ul {
   text-align: left;
   list-style: none;
   justify-self: end;
+}
+
+.dark-light-button {
+  max-width: 50px;
+  margin-left: auto;
+  margin-right: 2em;
+  cursor: pointer;
 }
 
 /**************************

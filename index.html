@@ -24,12 +24,16 @@
     <header>
       <h1>Romantic Decay</h1>
       <p>door: Marnie Rekveld</p>
-        <button class="menu-button" type="button">
+        <button class="menu-button" 
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-menu"
+        aria-label="Menu openen">
           <img src="./images/icon lily small.webp" alt="open menu">
         </button>      
     </header>
 
-    <nav class="menu-nav">
+    <nav class="menu-nav" id="main-menu" inert aria-hidden="true">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href= #>Romantic Decay</a></li>
@@ -38,6 +42,9 @@
           <li><a href= "Contact.html">Meer over mij</a></li>
           <li><a href="https://github.com/MarnieRek/Marnie-MB-Rekveld/blob/main/README.md">Learning Log</a></li>
         </ul>
+        <button class="dark-light-button" type="button">
+          <img src="./images/icon-sun-wip.jpg" alt="dark mode">
+        </button>
       </nav>
 
     <main>
