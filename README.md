@@ -1,3 +1,30 @@
+8 december (dinsdag);
+Practicum: Toegankelijkheid
+
+
+7 december (maandag);
+Bi-weekly geek 2
+
+
+
+---
+4 december (vrijdag);
+Vandaag hebben wij een presentatie gekregen over hoe je een website toegankelijk kan maken en voor wie het specifiek nodig is.
+Werk met een voicereader en probeer zonder toetsenbord te navigeren op meerdere websites.
+
+Practicum: Position + Dialogs
+
+
+1. Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?
+Dat is een controle om je code te valideren. Daarvoor heb ik de website https://validator.w3.org/ gebruikt.
+
+2. Welke dingen vielen je op?
+De enige errors die ik heb tot nu toe gaan over de manier waarop ik mijn afbeeldingen een naam heb gegeven. Het moet zonder spatie en met -.
+
+3. Welke feedback heb je ontvangen tijdens het gesprek met je docenten?
+Dat mijn achtergrond te strak was.
+
+---
 2 december (woensdag); 
 
 Practica grid-areas:
@@ -8,6 +35,7 @@ Oefening 2: https://codepen.io/editor/Marnie-Rekveld/pen/01a23709-acec-727c-960b
 
 Oefening 3: https://codepen.io/editor/Marnie-Rekveld/pen/01a23722-479e-71cc-9fdb-2da059ef87a7
 
+---
 1 december (dinsdag);
 
 Practicum Everything images:
@@ -21,10 +49,13 @@ En de stappen gevolgt op het DLO.
 
 Check-out:
 1. Wat zijn HTML landmark role elements?
+Onderdelen die de stuctuur van een website gemakkelijk voor een voicereader.
 
 2. Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+h1 is de titel en h2-h6 zijn kopjes die steeds smaller worden om hierarcy te bepalen.
 
 3. Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+Ik accepteer ze altijd, tuurlijk wil ik niet dat iedereen mijn persoonlijke informatie maar het boeit mij ook niet genoeg om alles te gaan lezen.
 
 ---
 27 november (vrijdag); voortgang

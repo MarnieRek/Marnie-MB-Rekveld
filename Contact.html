@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="jouw naam" />
+    <meta name="author" content="Marnie Rekveld" />
     <meta name="color-scheme" content="dark light" />
 
-    <title>Digital garden van ...</title>
+    <title>Digital garden van Marnie Rekveld</title>
     <link rel="stylesheet" href="./css/normal.css" />
 
     <!-- Voeg jouw eigen domein toe in data-page  -->
@@ -22,22 +22,29 @@
   </head>
   <body>
     <header>
-      <h1>Romantic Decay</h1>
+      <h1 lang="en">Romantic Decay</h1>
       <p>door: Marnie Rekveld</p>
-        <button class="menu-button" type="button">
+        <button class="menu-button" 
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-menu"
+        aria-label="Menu openen">
           <img src="./images/icon lily small.webp" alt="open menu">
         </button>      
     </header>
 
-    <nav class="menu-nav">
+    <nav class="menu-nav" id="main-menu" inert aria-hidden="true">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href= #>Romantic Decay</a></li>
-          <li><a href= #>Wat vliegt daar?</a></li>
-          <li><a href= #>Wat groeit er om?</a></li>
+          <li lang="en"><a href= "#">Romantic Decay</a></li>
+          <li><a href= "#">Wat vliegt daar?</a></li>
+          <li><a href= "#">Wat groeit er om?</a></li>
           <li><a href= "Contact.html">Meer over mij</a></li>
           <li><a href="https://github.com/MarnieRek/Marnie-MB-Rekveld/blob/main/README.md">Learning Log</a></li>
         </ul>
+        <button class="dark-light-button" type="button">
+          <img src="./images/icon-sun-wip.jpg" alt="dark mode">
+        </button>
       </nav>
 
   <!--Acces Key: 3c6517c0-9e90-4673-9a5f-9d01e99f4da5 -->
