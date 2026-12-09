@@ -1,7 +1,18 @@
+9 december (woensdag);
+
+Check-out:
+
+1. Bedenkt wat je nog gaat doen voor vrijdag
+
+2. Doe het...
+
+3. Update je learning log met wat je gedaan hebt
+
+---
 8 december (dinsdag);
 Practicum: Toegankelijkheid
 
-
+---
 7 december (maandag);
 Bi-weekly geek 2
 
@@ -12,9 +23,19 @@ Bi-weekly geek 2
 Vandaag hebben wij een presentatie gekregen over hoe je een website toegankelijk kan maken en voor wie het specifiek nodig is.
 Werk met een voicereader en probeer zonder toetsenbord te navigeren op meerdere websites.
 
-Practicum: Position + Dialogs
+<details>
+<summary>Practicum: Position + Dialogs</summary>
+Oefening 1: https://codepen.io/editor/Marnie-Rekveld/pen/01a25a26-3df7-7058-8a16-89a5e0f833a8
 
+Oefening 2: https://codepen.io/editor/Marnie-Rekveld/pen/01a25a43-9f02-714a-9591-af4835aa92b1
 
+Ik weet niet waarom de achtergrond niet wilt blurren of waarom de 'help' knop er nog voor blijft hangen. Kon ook niks anders vinden in de uitwerking.
+
+Oefening 3: https://codepen.io/editor/Marnie-Rekveld/pen/01a25a58-ca35-703a-aca7-b5935151c165
+
+</details>
+
+Check-out:
 1. Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?
 Dat is een controle om je code te valideren. Daarvoor heb ik de website https://validator.w3.org/ gebruikt.
 
@@ -24,16 +45,20 @@ De enige errors die ik heb tot nu toe gaan over de manier waarop ik mijn afbeeld
 3. Welke feedback heb je ontvangen tijdens het gesprek met je docenten?
 Dat mijn achtergrond te strak was.
 
+
 ---
 2 december (woensdag); 
 
-Practica grid-areas:
+<details>
+<summary>Practicum grid-areas</summary>
 
 Oefening 1: https://codepen.io/editor/Marnie-Rekveld/pen/01a236e3-4278-764c-98eb-c6494631990b
 
 Oefening 2: https://codepen.io/editor/Marnie-Rekveld/pen/01a23709-acec-727c-960b-003e3f056740
 
 Oefening 3: https://codepen.io/editor/Marnie-Rekveld/pen/01a23722-479e-71cc-9fdb-2da059ef87a7
+
+</details>
 
 ---
 1 december (dinsdag);
@@ -43,11 +68,14 @@ Practicum Everything images:
 <img src="./readme-images/Screenshot 2026-12-02 141155.png" alt="oefening 2 everything images">
 
 30 november (maandag); sprint 2
-Practicum formulieren:
+<details>
+<summary>Practicum formulieren</summary>
 Ik heb een account aangemaakt bij web3forms om de 'lelijke' formulier template code te kopiëren en heb vervolgens een html pagina aangemaakt om daar het formulier gemakkelijk in te stylen.
 En de stappen gevolgt op het DLO.
+</details>
 
-Check-out:
+<details>
+<summary>Check-out</summary>
 1. Wat zijn HTML landmark role elements?
 Onderdelen die de stuctuur van een website gemakkelijk voor een voicereader.
 
@@ -56,6 +84,7 @@ h1 is de titel en h2-h6 zijn kopjes die steeds smaller worden om hierarcy te bep
 
 3. Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
 Ik accepteer ze altijd, tuurlijk wil ik niet dat iedereen mijn persoonlijke informatie maar het boeit mij ook niet genoeg om alles te gaan lezen.
+</details>
 
 ---
 27 november (vrijdag); voortgang

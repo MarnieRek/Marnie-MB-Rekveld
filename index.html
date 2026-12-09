@@ -6,7 +6,7 @@
     <meta name="author" content="Marnie Rekveld" />
     <meta name="color-scheme" content="dark light" />
 
-    <title><span lang="en">Digital garden</span> van Marnie Rekveld</title>
+    <title>Digital garden van Marnie Rekveld</title>
     <link rel="stylesheet" href="./css/normal.css" />
 
     <!-- Voeg jouw eigen domein toe in data-page  -->
@@ -28,8 +28,8 @@
         type="button"
         aria-expanded="false"
         aria-controls="main-menu"
-        aria-label="Menu openen">
-          <img src="./images/icon lily small.webp" alt="open menu">
+        >
+          <img src="./images/button-wip.webp" alt="menu openen">
         </button>      
     </header>
 
@@ -42,9 +42,19 @@
           <li><a href= "Contact.html">Meer over mij</a></li>
           <li><a href="https://github.com/MarnieRek/Marnie-MB-Rekveld/blob/main/README.md">Learning Log</a></li>
         </ul>
-        <button class="dark-light-button" type="button">
-          <img src="./images/icon-sun-wip.jpg" alt="dark mode">
-        </button>
+        <form>
+          <label for="system-mode">
+            <input type="radio" id="system-mode" name="color-theme" value="auto" checked> 💻 auto
+          </label>
+          <label for="light-mode">
+            <input type="radio" id="light-mode" name="color-theme" value="light"> 
+            <img src="./images/icon-sun-wip.jpg" alt="lichte thema"> Licht
+          </label>
+          <label for="dark-mode">
+            <input type="radio" id="dark-mode" name="color-theme" value="dark">
+            <img src="./images/gothic-moon-icon.jpg" alt="donkere thema"> Donker
+          </label>
+        </form>
       </nav>
 
     <main>

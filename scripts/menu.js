@@ -10,23 +10,17 @@ function toggleMenu( ) {
     nav.classList.toggle("is-open")
     menuButton.classList.toggle("is-open");
 
-     const isOpen = nav.classList.contains("is-open");
+    const isOpen = nav.classList.contains("is-open");
 
-     console.log("Menu geopend:", isOpen);
-     console.log("Menu inert:", nav.inert);
+    console.log("Menu geopend:", isOpen);
+    console.log("Menu inert:", nav.inert);
 
-     nav.inert = !isOpen;
-     menuButton.setAttribute("aria-expanded", isOpen);
-     menuButton.setAttribute(
-        "aria-label",
-        isOpen ? "Menu sluiten" : "Menu openen"
-    );
+    nav.inert = !isOpen;
+    menuButton.setAttribute("aria-expanded", isOpen);
 
     if (isOpen) {
-        menuImg.src = "./images/icon lily open small.webp";
-        menuImg.alt = "Close menu";
+        menuImg.alt = "Menu sluiten";
     } else {
-        menuImg.src = "./images/icon lily small.webp";
-        menuImg.alt = "Open menu";
+        menuImg.alt = "Menu openen";
     }
 };

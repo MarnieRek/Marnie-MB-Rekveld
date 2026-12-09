@@ -96,6 +96,11 @@ a {
   color: var(--link);
   font-family: "hackensack";
   letter-spacing: .1em; 
+
+  &:focus-visible {
+    border-color: rgb(143, 80, 29);
+    border: 1px;
+  }
 }
 
 /**************************
@@ -107,12 +112,17 @@ header {
   grid-template-columns: 1fr auto;
   grid-template-rows: auto auto;
   align-items: start;
+  /* background-color: light dark(ivory,darkgreen); */
   background-color: var(--background);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);  
   padding: 1em;
   position: sticky;
   top: 0;
   z-index: 10;
+
+  @media screen and (min-width: 700px) {
+    grid-template-columns: max-content 1fr max-content;
+  }
 }
 
 header h1 {
@@ -142,19 +152,25 @@ header p {
 
  appearance: none;
  border:none;
-}
 
-.menu-button img {
-  width: 50px;
-  height: auto;
-  display: block;
-  grid-column-start: 3;
-}
+ transition: .3s;
 
- &.is-open{ 
-  background-image: url(../images/icon\ lily\ open\ small.webp);
+ &.is-open {
+  rotate: -90deg;
  }
 
+  &:focus-visible {
+    outline: 3px solid darkgreen;
+    outline-offset: 5px;
+  }
+
+  img {
+    width: 50px;
+    height: auto;
+    display: block;
+    grid-column-start: 3;
+  }
+}
 
 .menu-nav {
   display: flex;
@@ -173,24 +189,19 @@ header p {
   translate:100% 0;
   z-index: 20;
   transition: translate .5s;
-}
 
-.menu-button:focus-visible {
-    outline: 3px solid darkgreen;
-    outline-offset: 5px;
-}
-
-.menu-nav.is-open{ 
+  &.is-open{ 
     translate: 0 0;
   }
 
-  .menu-nav ul {
+  ul {
     margin: 0;
     font-size: 1.2em;
     line-height: 1.8em;
     padding: 2em;
     list-style: none;
   }
+}
 
 header ul {
   grid-column: 3;
@@ -201,21 +212,58 @@ header ul {
   justify-self: end;
 }
 
-.dark-light-button {
-  max-width: 50px;
-  margin-left: auto;
-  margin-right: 2em;
-  cursor: pointer;
+body > nav > form {
+  display:flex;
+}
+
+body > nav > form label {
+  display: grid;
+  justify-items: center;
+  background-color: red;
+
+  position:relative;
+
+  img {
+    width:6em;
+  }
+
+  input {
+    position:absolute;
+    left:0;
+    right:0;
+    top:0;
+    bottom:0;
+
+    outline:none;
+
+    appearance: none;
+    margin:0;
+  }
+}
+
+body > nav > form label:has( input:checked ) {
+  rotate:45deg;
+}
+
+body > nav > form label:has( input:focus ) {
+  outline: solid .15em red;
+  outline-offset:.3em;
 }
 
 /**************************
 * MARK: Body & Main
 **************************/
+
 body {
-  background-image: url(../images/Gothic-window-bg.svg);
+  background-image: url(../images/background-dg-sprint-2.webp);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center 8.65em;
+
+  @media (prefers-color-scheme: dark) {
+    background-image: url(../images/background-digital-dark-mode.webp);
+  }
+
 
   main {
     display: grid;
@@ -226,7 +274,11 @@ body {
     min-height: 313vh;
     margin: auto;
     margin-top: 80px;
-  }
+
+    @media screen and (min-width: 700px) {
+      grid-template-columns: 1fr 1fr;
+      }
+    }
   }
 
   article {
@@ -238,6 +290,10 @@ body {
     padding: 0;
     text-align: center;
     align-items: start;
+
+    @media screen and (min-width: 700px) {
+      grid-template-columns: 1fr 1fr;
+      }
   }
 
   article h2 {
@@ -262,9 +318,14 @@ form {
   padding: 20px;
 }
 
-label:has(input[type="checkbox"]) {
- display: flex;
- align-items: baseline;
+label {
+  gap: .25em;
+  margin-block-end: 1em;
+
+  &:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: baseline;
+  }
 }
 
 textarea {
@@ -309,10 +370,10 @@ fieldset {
  background: var(--bg-invalid);
  margin-block-end: 1em;
  border: 1px solid var(--highlight-invalid);
-}
 
-fieldset:valid {
+ &:valid {
     background: var(--bg-valid);
+  }
 }
 
 legend {
@@ -321,11 +382,6 @@ legend {
     margin: 2em -1em;
     padding: .5em 1em 0;
     font-weight: bold;
-}
-
-label {
-  gap: .25em;
-  margin-block-end: 1em;
 }
 
 /**************************
@@ -338,20 +394,35 @@ footer {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1em;
-}
 
-footer nav {
-  grid-column: 1;
-  grid-row: auto;
-}
+  @media screen and (min-width: 700px) {
+    grid-template-columns: 40% auto;
+    grid-template-rows: 50% auto;   
+    }
 
-footer ul{
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 10px;
-  list-style: none;
-  padding: 1em;
-  font-size: 1.2em;
+  nav {
+    grid-column: 1;
+    grid-row: auto;
+
+  @media screen and (min-width: 700px) {
+    grid-column: 1;
+    grid-row: 1/3;
+    }
+  }
+
+  ul{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    list-style: none;
+    padding: 1em;
+    font-size: 1.2em;
+
+  @media screen and (min-width: 700px) {
+    grid-template-columns: repeat(2, 200px);
+    grid-template-rows: repeat(3, auto);
+    }
+  }
 }
 
 .back-to-top {
@@ -362,12 +433,20 @@ footer ul{
   border: none;
   width: 50px;
   margin: 0 1em 1em 0;
-}
 
-.back-to-top img {
-  width: 50px;
-  height: auto;
-  display: block;  
+  @media screen and (min-width: 700px) {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    align-self: start;
+    margin: 1em;
+    }
+
+  img {
+    width: 50px;
+    height: auto;
+    display: block;  
+  }
 }
 
 .webring {
@@ -376,73 +455,30 @@ footer ul{
   align-items: center;
   height: auto;
   margin-top: 15px;
-}
 
-.webring h2 {
-  margin: 0;
-  text-align: center;
-}
-
-.webring ul {
-  display: block;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  text-align: center;
-}
-
-.webring a {
-  color: var(--link-alt); 
-}
-
-/**************************
-* MARK: Groter scherm
-**************************/
-@media screen and (min-width: 700px) {
-  
-  
-  header {
-    grid-template-columns: max-content 1fr max-content;
-  }
-
-
-  main {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  article {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  footer {
-    grid-template-columns: 40% auto;
-    grid-template-rows: 50% auto;
-  }
-
-  footer ul {
-    grid-template-columns: repeat(2, 200px);
-    grid-template-rows: repeat(3, auto);
-  }
-
-  footer nav {
-    grid-column: 1;
-    grid-row: 1/3;
-  }
-
-  .back-to-top {
-    grid-column: 2;
-    grid-row: 1;
-    justify-self: end;
-    align-self: start;
-    margin: 1em;
-  }
-
-  .webring {
+  @media screen and (min-width: 700px) {
     margin-right: 1em;
     margin-top: 0;
     grid-column: 2;
     grid-row: 2;
     align-items: flex;
     justify-self: end;
+    }
+
+  h2 {
+    margin: 0;
+    text-align: center;
+  }
+
+  ul {
+    display: block;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+  }
+
+  a {
+    color: var(--link-alt); 
   }
 }
