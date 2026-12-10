@@ -28,32 +28,57 @@
 **************************/
 
 html {
-  color-scheme: light dark;
-    --background: ivory;
-    --color-text: ivory;
-    --titel: darkgreen;
-    --kopjes: darkgreen;
-    --kopjes-alt: grey;
-    --link: rgb(119, 188, 121);
-    --link-alt: rgb(143, 80, 29); 
+  --witruimte-s: 1.5rem;
+  --witruimte-m: 2rem;
+  --witruimte-l: 3rem;
 
-  @media (prefers-color-scheme: light) {
-    color-scheme: dark;
-    --background: darkgreen;
-    --color-text: grey;
-    --titel: tan;
-    --kopjes-alt: ivory;
-    --link: lightyellow;
-    --link-alt: tan;
-  }
-  
+  color-scheme: light;
+  --background: ivory;
+  --color-text: rgb(143, 80, 29);
+  --titel: #35522b;
+  --titel-alt: #35522b;
+  --kopjes: #35522b;
+  --kopjes-alt: rgb(143, 80, 29);
+  --link: rgb(119, 188, 121);
+  --link-alt: rgb(143, 80, 29);
+
   scroll-padding-top: 5em;
 
   @media (prefers-reduced-motion: no-preference) {
     scroll-behavior: smooth;
   }
-}
 
+  @media (prefers-color-scheme: dark) {
+    &:not([data-theme]) {
+      color-scheme: dark;
+      --background: #35522b;
+      --color-text: ivory;
+      --titel: tan;
+      --titel-alt: white;
+      --kopjes: tan;
+      --kopjes-alt: ivory;
+      --link: lightyellow;
+      --link-alt: tan;
+    }
+  }
+
+  &[data-theme="dark"] {
+    color-scheme: dark;
+    --background: #35522b;
+    --color-text: ivory;
+    --titel: tan;
+    --titel-alt: white;
+    --kopjes: tan;
+    --kopjes-alt: ivory;
+    --link: lightyellow;
+    --link-alt: tan;
+  }
+
+  &[data-theme="light"] {
+    color-scheme: light;
+  }
+}
+  
 /**************************
 * MARK: Algemene Styling
 **************************/
@@ -96,12 +121,25 @@ a {
   color: var(--link);
   font-family: "hackensack";
   letter-spacing: .1em; 
+}
 
-  &:focus-visible {
-    border-color: rgb(143, 80, 29);
-    border: 1px;
+:focus-visible {
+  outline: 3px solid #e8a0a0;
+  outline-offset: 3px;
+
+  @media (prefers-color-scheme: dark) {
+  html:not([data-theme]) &{
+    outline: 3px solid #f3baba;
+    outline-offset: 3px;
+    }
+  }
+
+  html[data-theme="dark"] &{
+    outline: 3px solid #f3baba;
+    outline-offset: 3px;
   }
 }
+
 
 /**************************
 * MARK: Header
@@ -112,7 +150,6 @@ header {
   grid-template-columns: 1fr auto;
   grid-template-rows: auto auto;
   align-items: start;
-  /* background-color: light dark(ivory,darkgreen); */
   background-color: var(--background);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);  
   padding: 1em;
@@ -153,16 +190,11 @@ header p {
  appearance: none;
  border:none;
 
- transition: .3s;
+ transition: rotate .3s;
 
  &.is-open {
   rotate: -90deg;
  }
-
-  &:focus-visible {
-    outline: 3px solid darkgreen;
-    outline-offset: 5px;
-  }
 
   img {
     width: 50px;
@@ -214,17 +246,38 @@ header ul {
 
 body > nav > form {
   display:flex;
+  gap: 3em;
+  justify-content: center;
+  align-content: center;
+  
+  input {
+    outline: none;
+  }
 }
 
 body > nav > form label {
   display: grid;
   justify-items: center;
-  background-color: red;
+  background-color: rgb(119, 188, 121);
+  color: #35522b;
+  font-family: "hackensack";
+  letter-spacing: .1em;
+
+  @media (prefers-color-scheme: dark) {
+  html:not([data-theme]) &{
+    background-color: ivory;
+    }
+  }
+
+  html[data-theme="dark"] &{
+    background-color: ivory;
+  }
 
   position:relative;
 
   img {
-    width:6em;
+    width:4em;
+    border: none;
   }
 
   input {
@@ -241,14 +294,34 @@ body > nav > form label {
   }
 }
 
-body > nav > form label:has( input:checked ) {
-  rotate:45deg;
+body > nav > form input:hover {
+    outline: none;
+    cursor: pointer;
 }
 
-body > nav > form label:has( input:focus ) {
-  outline: solid .15em red;
-  outline-offset:.3em;
+body > nav > form label:has( input:checked ) {
+  transform: scale(1.2);
+  transition: translate .2s;
+  background-color: ivory;
+  box-shadow: inset 0 0 0 3px #35522b;
+  color: #35522b;
+
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme]) &{
+      background-color: #35522b;
+      box-shadow: inset 0 0 0 3px ivory;
+      color: ivory;
+    }
+  }
+
+  html[data-theme="dark"] &{
+    background-color: #35522b;
+    box-shadow: inset 0 0 0 3px ivory;
+    color: ivory;
+  }
 }
+
+
 
 /**************************
 * MARK: Body & Main
@@ -264,51 +337,51 @@ body {
     background-image: url(../images/background-digital-dark-mode.webp);
   }
 
-
   main {
     display: grid;
     grid-template-columns: 1fr;
-    row-gap: 2em;
+    grid-template-rows: max-content, max-content;
 
     max-width: 50em;
     min-height: 313vh;
     margin: auto;
-    margin-top: 80px;
+    margin-top: 80px; 
 
-    @media screen and (min-width: 700px) {
-      grid-template-columns: 1fr 1fr;
-      }
+    align-content: start;
+    text-align: center;
     }
   }
 
-  article {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2em;
-    height: fit-content;
-    margin: 0;
-    padding: 0;
-    text-align: center;
-    align-items: start;
+   html[data-theme="dark"] body {
+    background-image: url(../images/background-digital-dark-mode.webp);
+  }
+
+  html[data-theme="light"] body {
+    background-image: url(../images/background-dg-sprint-2.webp);
+  }
+
+  main h2,
+  main p {
+    max-height: max-content;
+    margin-left: var(--witruimte-m);
+    margin-right: var(--witruimte-m);
+    padding-top: var(--witruimte-s);
 
     @media screen and (min-width: 700px) {
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       }
-  }
-
-  article h2 {
-    margin: 10px 0;
-  }
+   }
 
 /**************************
 * MARK: Formulier
 **************************/
+/*! Het meeste staat uit omdat het in de weg zat met de radio button form in het hamburgermenu !*/
 
 html {
     --bg-invalid: rgb(143, 80, 29);
     --bg-valid: lightgreen;
     --highlight-valid: green;
-    --highlight-invalid: white;
+    --highlight-invalid: red;
 }
 
 form { 
@@ -337,32 +410,32 @@ textarea {
 
 input, textarea {
  font: inherit;
- border: 1px solid var(--highlight-invalid);
+ /* border: 1px solid var(--highlight-invalid); */
 }
 
 input:focus,
 textarea:focus,
 button:focus{
-    outline: .2em solid var(--highlight-invalid);
+    /* outline: .2em solid var(--highlight-invalid); */
     outline-offset: .2em;
 }
 
-input:hover,
+/* input:hover,
 textarea:hover,
 button:hover{
-    outline: .2em solid white;
+    outline: .2em solid black;
     outline-offset: .2em;
-}
+} */
 
-input:valid,
+/* input:valid,
 textarea:valid{
     border: 1px solid var(--highlight-valid);
-}
+} */
 
-input:valid:focus,
+/* input:valid:focus,
 textarea:valid:focus{
     outline: .2em solid var(--highlight-valid);
-}
+} */
 
 fieldset {
  border: none;
@@ -377,11 +450,11 @@ fieldset {
 }
 
 legend {
-    background: inherit;
-    width: 100%;
-    margin: 2em -1em;
-    padding: .5em 1em 0;
-    font-weight: bold;
+  background: inherit;
+  width: 100%;
+  margin: 2em -1em;
+  padding: .5em 1em 0;
+  font-weight: bold;
 }
 
 /**************************
@@ -454,20 +527,21 @@ footer {
   flex-direction: column;
   align-items: center;
   height: auto;
-  margin-top: 15px;
+  margin-top: var(--witruimte-l);
 
   @media screen and (min-width: 700px) {
     margin-right: 1em;
     margin-top: 0;
     grid-column: 2;
     grid-row: 2;
-    align-items: flex;
+    align-items: center;
     justify-self: end;
     }
 
   h2 {
     margin: 0;
     text-align: center;
+    color: var(--titel-alt);
   }
 
   ul {

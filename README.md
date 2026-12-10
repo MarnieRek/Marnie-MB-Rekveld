@@ -1,3 +1,12 @@
+To-do list before feedback:
+-add a hover indicator (scale 1.2?) to interactive elements
+-change text selection highlight (::selection)
+-draw all icons 
+-start working on the contactform
+-think about info for other pages
+-the arrow 'shoots' north and out of screen when back-to-top is pressed (EXTRA EXTRA EXTRA!)
+-menu-icon bigger on pc, scales down for phone
+
 9 december (woensdag);
 
 Check-out:

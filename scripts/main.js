@@ -112,3 +112,24 @@ function getPreviousSite(sites, currentIndex) {
 function getNextSite(sites, currentIndex) {
   return sites[currentIndex + 1 > sites.length - 1 ? 0 : currentIndex + 1]
 }
+
+
+const themeOptions = document.querySelectorAll(
+    'input[name="color-theme"]'
+);
+
+function changeTheme(theme) {
+    if (theme === "auto") {
+        document.documentElement.removeAttribute("data-theme");
+    } else {
+        document.documentElement.setAttribute("data-theme", theme);
+    }
+}
+
+themeOptions.forEach((option) => {
+    option.addEventListener("change", () => {
+        if (option.checked) {
+            changeTheme(option.value);
+        }
+    });
+});
