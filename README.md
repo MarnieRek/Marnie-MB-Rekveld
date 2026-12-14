@@ -1,22 +1,80 @@
+
+---
+14 december (maandag);
+
+Vandaag hebben wij een presentatie gekregen van Diederik over de volgende opdracht waarbij wij een songtekst moeten vormgeven.
+
+Ik heb gekozen voor een van de gegeven liedjes; Let it happen van Tame Impala, ik vind het persoonlijk het leukste nummers en kreeg al best snel ideeën toen ik de lyrics zag.
+Het liefst wou ik zelf een nummer kiezen en ik had er al een paar gekozen (Superposition - Young the Giant, My R. - lollia, The world is a marble heart - AJR) maar dat moeten ze eerst nog goedgekeurd worden... en ik wou door met schetsen.
+
+<img>
+<img>
+<img>
+
+Check out:
+1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
+
+- Kerning: De ruimte tussen twee specifieke letters aanpassen zodat ze visueel goed bij elkaar passen.
+ 
+- Tracking: De algemene ruimte tussen alle letters in een woord of tekst aanpassen.
+ 
+- Leading: De verticale afstand tussen twee tekstregels.
+ 
+- Flush-left: Tekst die links uitgelijnd is en rechts een ongelijke rand heeft.
+ 
+- Flush-right: Tekst die rechts uitgelijnd is en links een ongelijke rand heeft.
+ 
+- Centered: Tekst die in het midden is uitgelijnd.
+ 
+- Justified: Tekst die zowel links als rechts recht uitgelijnd is door de ruimtes tussen woorden aan te passen.
+ 
+- Indent: Een inspringing aan het begin van een tekstregel of alinea.
+ 
+- Outdent: Een tekstregel die verder naar buiten staat dan de rest van de alinea.
+ 
+- Modular scale: Een systeem waarbij verschillende lettergroottes worden bepaald door een vaste verhouding, zodat de typografie samenhangend is.
+ 
+- Movable type: Losse, verplaatsbare letters die gebruikt worden om teksten te drukken.
+ 
+- Focus point: Het belangrijkste onderdeel van een ontwerp waar je als eerste aandacht naartoe wordt getrokken.
+ 
+- Vijf soorten contrast: Verschillen in een ontwerp die onderdelen laten opvallen: groottecontrast, kleurcontrast, vormcontrast, gewichtcontrast (dik en dun) en richtingscontrast.
+ 
+- Spatial tension: Spanning in een ontwerp die ontstaat door de plaatsing, afstand en verhouding tussen verschillende elementen.
+
+2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. 
+Ik hou persoonlijk van 1.5rem, het is universeel en veel gebruikt voor een reden.
+
+3. Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
+Ik zou grootte gebruiken omdat dat in schetsen ook vaak de hiërarchie met weinig al heel duidelijk is.
+
+---
+11 december (vrijdag);
+
+Feedback sprint 2 Diederik:
+Probeer een eenheid te maken met de ideeën die je hebt, laat los dat de achtegrond alleen een achtegrond is en meer een elementen dat duidelijk is zonder tekst.
+
+
+---
 10 december (donderdag);
 
 To-do list before feedback:
 
--add a hover indicator (scale 1.2?) to interactive elements
+- add a hover indicator (scale 1.2?) to interactive elements
 
--change text selection highlight (::selection)
+- change text selection highlight (::selection)
 
--draw all icons 
+- draw all icons 
 
--start working on the contactform
+- start working on the contactform
 
--think about info for other pages
+- think about info for other pages
 
--the arrow 'shoots' north and out of screen when back-to-top is pressed (EXTRA EXTRA EXTRA!)
+- the arrow 'shoots' north and out of screen when back-to-top is pressed (EXTRA EXTRA EXTRA!)
 
--menu-icon bigger on pc, scales down for phone
+- menu-icon bigger on pc, scales down for phone
 
--menu-icon show sunlight/dark through window (EXTRA)
+- menu-icon show sunlight/dark through window (EXTRA)
 
 Ik wil nog veel doen voor de deadline van morgen(vandaag) maar ik moest ook nog alles documenteren dus was er geen tijd meer voor en zal ik er mee bezig gaan in de volgende sprint.
 
@@ -138,21 +196,21 @@ Code mag wat opgeruimt worden (haal onnodige code weg), nest code bij elkaar (do
 
 To-do lijstje; 
 
--Dark/light versie
+- Dark/light versie
 
--Meer inhoud
+- Meer inhoud
 
--Werkende navigatie linkss
+- Werkende navigatie linkss
 
--Achtergrond hamburgermenu designen
+- Achtergrond hamburgermenu designen
 
--Lily icon transparantie weghalen (niet te zien op mac)
+- Lily icon transparantie weghalen (niet te zien op mac)
 
--De spaties vervangen met - bij afbeelding en anderen bronnen.
+- De spaties vervangen met - bij afbeelding en anderen bronnen.
 
--Met custom-properties werken
+- Met custom-properties werken
 
--Bekijk architectuur websites 'hoe doen zij het?'
+- Bekijk architectuur websites 'hoe doen zij het?'
 
 Websites ter inspiratie:
 
