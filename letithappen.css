@@ -7,3 +7,34 @@
 body{
   font-family: 'Seraphs';
 }
+
+Body {
+  background-color: #654B77;
+}
+
+h1 {
+  color: #30224C;
+  font-size: 5em;
+  font-weight: 700;
+  font-style: italic;
+}
+
+h2 {
+  color: #35273f;
+  font-size: 2em;
+}
+
+a{
+  color: #BCA3C1;
+  font-weight: 700;
+}
+
+p {
+  background: linear-gradient(#E32833, #ECA42D);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: 1.2em;
+  line-height: 1.8em;
+}
