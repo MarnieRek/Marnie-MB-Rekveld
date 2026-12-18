@@ -1,3 +1,12 @@
+16 december (woensdag);
+
+Check-out:
+
+1. Waarom is het goed om een grid in je ontwerp toe te passen?Noem een reden voor de ontwerper en een voor de bezoeker.
+
+2. Noem drie manieren om chaos in je ontwerp te voorkomen.
+
+3. Hoeveel gekkigheid moet er in je werk zitten?
 
 ---
 14 december (maandag);
